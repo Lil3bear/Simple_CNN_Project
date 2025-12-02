@@ -1,0 +1,19 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Dataset / large files
+data/
+checkpoint.pth
+*.pth
+
+# Jupyter
+*.ipynb
+
+# OS/files
+.DS_Store
+Thumbs.db
